@@ -36,6 +36,7 @@ Databases are awesome!
 
 ### Embedded databases
 
+* [JSQL-NEO](https://github.com/vexify-org/JSQL-neo)
 * [SQLite](https://www.sqlite.org/)
 
 ### Graph databases
