@@ -37,6 +37,7 @@ Databases are awesome!
 ### Embedded databases
 
 * [SQLite](https://www.sqlite.org/)
+* [DurableStore](https://github.com/nazeeh111/DurableStore)
 
 ### Graph databases
 
